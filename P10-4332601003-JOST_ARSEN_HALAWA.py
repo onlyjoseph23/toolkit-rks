@@ -12,7 +12,7 @@ def hitung_sha256(nama_berkas):
         return hashlib.sha256(f.read()).hexdigest()
 
 
-# Soal 3: 
+# Soal 3:
 def muat_ports(nama_berkas):
     ports = []
     try:
@@ -27,7 +27,9 @@ def muat_ports(nama_berkas):
 
 
 # Soal 1: 
+
 def cek_integritas(nama_berkas):
+    # Pakai awalan baseline- biar mudah dibedakan dari file aslinya
     baseline = "baseline-" + nama_berkas
     try:
         hash_sekarang = hitung_sha256(nama_berkas)
