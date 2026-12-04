@@ -68,4 +68,4 @@ while True:
     elif pilihan == "0":
         break
     else:
-        print("Pilihan tidak valid.")
+        print("Pilihan tidak valid. Silakan pilih 1, 2, 3, atau 0")
